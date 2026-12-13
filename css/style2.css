@@ -1,0 +1,172 @@
+body 
+{
+	background-color: #f7f3ef;
+	color: #302923;
+	
+}
+
+header {
+background: #fffdfa;
+padding: 20px 8%;
+position: sticky;
+top: 0;
+z-index: 100;
+box-shadow: 0 2px 10px #00000008;
+}
+
+h1
+{
+	background: #5E4327;
+	padding: 45px;
+	border-radius: 15px;
+	max-width: 850px;
+	margin: auto;
+	text-align: center;
+	line-height: 2;
+	box-shadow: 0 5px 20px #00000008;
+}
+
+table
+{
+	margin: 30px;
+	border-collapse: collapse;
+	width: 80%;
+	background-color: #fffdfa;
+	border-spacing: 0;
+	border-radius: 12px;
+	overflow: hidden;
+	box-shadow: 0 5px 20px #0000010;
+
+}
+
+tr
+{
+	background-color: #ADA16D;
+	color: black;
+	padding: 15px;
+	font-size: 14px;
+	letter-spacing: 1px;
+}
+
+td
+{
+	padding: 20px 12px;
+	 border-bottom:1 px solid #eae2db ; 
+	 color: #5c5048;
+	 font-size: 14px;
+}
+
+tr:nth-child (even)
+{
+	background-color: #f3ece5;
+}
+
+tr:hover
+{
+	background-color: #eae2db;
+}
+
+body img 
+{
+border-radius: 15px;
+margin-top: 25px;
+margin-bottom: 15px;
+object-fit: cover;
+}
+
+body {
+background-color: #f7f3ef;
+}
+
+
+
+body table 
+{
+background-color: #fffdfa;
+border-spacing: 15px;
+border-radius: 15px;
+margin: 30px auto;
+box-shadow: 0 5px 20px #00000010;
+}
+
+
+
+body table img 
+{
+width: 220px;
+height: 180px;
+object-fit: cover;
+border-radius: 12px;
+margin: 10px;
+}
+
+
+
+body table h3 
+{
+color: #40352f;
+font-family: Georgia, serif;
+margin-top: 10px;
+}
+
+
+
+body table p 
+{
+color: #82766d;
+font-size: 13px;
+line-height: 1.6;
+}
+
+body form {
+background-color: #fffdfa;
+width: 70%;
+margin: 30px auto;
+padding: 30px;
+border-radius: 15px;
+box-shadow: 0 5px 20px #00000010;
+text-align: left;
+}
+
+body form p {
+color: #40352f;
+font-weight: bold;
+margin: 12px 0;
+}
+
+body form input[type="text"],
+body form input[type="email"],
+body form textarea {
+width: 100%;
+padding: 12px;
+border: 1px solid #d9cec4;
+border-radius: 8px;
+background-color: #f7f3ef;
+font-family: Arial, sans-serif;
+}
+
+body form textarea {
+resize: vertical;
+}
+
+body form input[type="submit"],
+body form input[type="reset"] {
+background-color: #40352f;
+color: white;
+padding: 12px 22px;
+border: none;
+border-radius: 20px;
+cursor: pointer;
+}
+
+body form input[type="submit"]:hover,
+body form input[type="reset"]:hover {
+background-color: #a58b76;
+}
+
+a img
+{
+	width: 200px;
+	margin: 9px;
+
+}
